@@ -1,5 +1,9 @@
 # fabletag
 
+Initial draft of repo using github copilot. 
+
+More to come... 
+
 Deterministic, memorable petnames paired with matching, cute fictional SVG avatars. Zero dependencies, Python 3.10+.
 
 <img src="examples/cozy-honey-blob.svg" width="128" alt="cozy-honey-blob" title="cozy-honey-blob">
